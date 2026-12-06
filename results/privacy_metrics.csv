@@ -1,0 +1,8 @@
+metric,value
+records,414
+groups,36
+k_records,3
+l_disease,2
+l_result,2
+max_distance_disease,0.754
+max_distance_result,0.373
