@@ -1,0 +1,4 @@
+*.csv
+!results/privacy_metrics.csv
+.ipynb_checkpoints/
+__pycache__/
